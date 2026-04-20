@@ -2,7 +2,7 @@ import { useState, useEffect } from 'react';
 import axios from 'axios';
 import './App.css';
 
-const API_URL = 'http://localhost:5001/api/todos';
+const API_URL = 'http://todobackend-ftg5h4ftc7g2f0fq.centralindia-01.azurewebsites.net/api/todos';
 
 function App() {
   const [todos, setTodos] = useState([]);
